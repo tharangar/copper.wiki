@@ -1,0 +1,14 @@
+
+
+Welcome to the copper-base wiki!
+
+Copper-base contains several main components.
+- **Postfix** as MTA (Mail Transfer Agent) and works as the SMTP (Simple Mail Transfer Protocol) server.
+- **Dovecot** as MDA (Mail Delivery Agent) and works as the IMAP (Internet Message Access Protocol) and POP (Post Office Protocol) server.
+- **OpenLDAP** for user management.
+- **RspamD** for spam filtering.
+- **Rainloop** for webmail.
+
+
+Postfix Configuration
+
