@@ -12,3 +12,9 @@ Copper-base contains several main components.
 
 Postfix Configuration
 
+- SSLDovecotConfiguration (https://wiki.dovecot.org/SSL/DovecotConfiguration)
+  The most important SSL settings are (in conf.d/10-ssl.conf): 
+  
+
+
+
