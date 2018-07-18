@@ -21,7 +21,7 @@ Postfix Configuration
  - ssl_key = </etc/ssl/private/dovecot.pem 
   
 
-,,,
+,,,.
 There are a couple of different ways to specify when SSL/TLS is required:
 
     ssl=no: SSL/TLS is completely disabled.
