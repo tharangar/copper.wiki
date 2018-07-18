@@ -15,9 +15,9 @@ Postfix Configuration
 - SSLDovecotConfiguration (https://wiki.dovecot.org/SSL/DovecotConfiguration)
   The most important SSL settings are (in conf.d/10-ssl.conf):
  - ssl = yes
-   # Preferred permissions: root:root 0444
+   // Preferred permissions: root:root 0444
    ssl_cert = </etc/ssl/certs/dovecot.pem
-   # Preferred permissions: root:root 0400
+   // Preferred permissions: root:root 0400
    ssl_key = </etc/ssl/private/dovecot.pem 
   
 
